@@ -1,0 +1,11 @@
+[package]
+name = "kdm6ad-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone Rust KDM6AD numerical kernels and dynamic differentiation"
+
+[lib]
+name = "kdm6ad"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
